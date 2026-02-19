@@ -1,1 +1,45 @@
-# SRRE
+# Systematic Review on Educational Recommender Systems Based on Competency (2020–2025)
+
+This repository contains the complete materials, search strategies, screening data, and extraction files associated with the systematic review entitled:
+
+**"Sistemas de Recomendação de Recursos Educacionais Baseados em Competências: Uma Revisão Sistemática (2020–2025)"**
+
+The review follows the PRISMA 2020 guidelines and investigates techniques, evaluation methods, challenges, and impacts of competency-based educational recommender systems.
+
+---
+
+## 📌 Objective
+
+To analyze empirical studies published between 2020 and 2025 that propose, implement, or evaluate educational recommender systems grounded in competency modeling.
+
+---
+
+## 🔎 Research Questions
+
+The review is structured around the following research questions:
+
+- **RQ1:** Which recommendation techniques and algorithms are used?
+- **RQ2:** What pedagogical objectives guide these systems?
+- **RQ3:** What types of data and metrics are used?
+- **RQ4:** How is system effectiveness evaluated?
+- **RQ5:** What impacts on learning and engagement are reported?
+- **RQ6:** What implementation challenges are identified?
+
+---
+
+## 📚 Data Sources
+
+Searches were conducted on May 20, 2025, in the following databases:
+
+- IEEE Xplore
+- ACM Digital Library
+- Scopus
+- ScienceDirect
+- SpringerLink
+
+Only peer-reviewed articles published in English between 2020 and 2025 were included.
+
+---
+
+## 📂 Repository Structure
+
